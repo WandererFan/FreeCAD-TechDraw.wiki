@@ -1,9 +1,10 @@
 Why a new module?
 
-The original Drawing module has some limitations. It is based on the QtSvg package (tinySVG) which is no longer being developed.
+The original Drawing module has some limitations. It is based on the QtSvg package (tinySVG).
 
 Some other drivers for TechDraw:
 * add dimensions on a drawing page which are updated automaticly when the part changes (ickby)
 * Views can be translated on the page by grabbing their borders, which would fix a 4 year old feature request of mine! issue #143 (normandc)
 * I also like Luke's method of allowing changing the text via clicking on the relevant text in the Drawing - much more polished than using the Property Editor.(ian.rees)
 * hatching requires an external SVG viewer
+* QtSvg is deprecated (blog.qt.digia.com/blog/2011/05/12/qt-modules-maturity-level-the-list)
