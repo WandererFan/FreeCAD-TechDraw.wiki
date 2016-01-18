@@ -2,12 +2,12 @@ Welcome to the FreeCAD-TechDraw wiki!
 
 This is the development site of the FreeCAD Technical Drawing module (TechDraw).  TechDraw is intended as a replacement for the SVG based Drawing module.  It is based on work started by mrlukeparry.
 
-The predecessor repositories are:
-ianrrees/FreeCAD-tinkering/Drawing-dev
-mrlukeparry/?????
+The predecessor repositories are: 
+* ianrrees/FreeCAD-tinkering/Drawing-dev
+* mrlukeparry/?????
 
 
 
-[FreeCAD home page](www.freecadweb.org)
+[FreeCAD home page](http://www.freecadweb.org)
 
 wandererfan@gmail.com
