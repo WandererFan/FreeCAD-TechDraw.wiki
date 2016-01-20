@@ -6,8 +6,8 @@ The predecessor repositories are:
 * ianrrees/FreeCAD_tinkering/Drawing_dev
 * mrlukeparry/FreeCAD_sf_master/drawing
 
-* [Why a new module?](whynew)
-* [Development Plan](devplan)
+[Why a new module?](whynew)  
+[Development Plan](devplan)
 
 [FreeCAD home page](http://www.freecadweb.org)
 
