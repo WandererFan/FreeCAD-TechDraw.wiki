@@ -8,6 +8,7 @@ The predecessor repositories are:
 
 [Why a new module?](whynew)  
 [Development Plan](devplan)
+[Testing](testing)
 
 [FreeCAD home page](http://www.freecadweb.org)
 
