@@ -1,5 +1,7 @@
 Why a new module?
 
+The origins of the Technical Drawing module can be traced starting here: [Luke's blog](http://freecadamusements.blogspot.co.uk/2013/01/the-drawing-module.html)
+
 The original Drawing module has some limitations. It is based on the QtSvg package (tinySVG).
 
 Some other drivers for TechDraw:
