@@ -1,7 +1,7 @@
 ### Development Plan
 
 Current Activity
-* Python scripting
+* [[Python scripting]]
 * Draft object
 
 Next Steps
