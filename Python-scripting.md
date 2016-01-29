@@ -4,7 +4,8 @@ The Python API is eventually intended to provide the full level of control affor
 
 Python interface to the TechDraw workbench:
 ---
-TBD
+Should provide at least the level of control as existing Drawing's Python interface.  Would be nice to preserve compatibility with it, but I suspect that the document model is different enough that it won't be possible.
+
 
 Python interface to the existing Drawing workbench:
 ---
@@ -38,3 +39,32 @@ Python interface to the existing Drawing workbench:
       No docs
     export("Oet")
       No docs
+
+Views are manipulated through their properties.  As an example (from https://github.com/gvoigt/freecad-storage-rack/blob/master/kitchen.FCMacro ):
+
+    doc.addObject('Drawing::FeaturePage','Page')
+    doc.Page.Template = App.getResourceDir()+'Mod/Drawing/Templates/A3_Landscape_ISO7200.svg'
+    
+    doc.addObject('Drawing::FeatureViewPart','ViewX')
+    doc.addObject('Drawing::FeatureViewPart','ViewY')
+    doc.addObject('Drawing::FeatureViewPart','ViewZ')
+    doc.addObject('Drawing::FeatureViewPart','ViewIso')
+    
+    Views = [ doc.ViewX, doc.ViewY, doc.ViewZ, doc.ViewIso ] 
+    ViewsDirection = [(1.0,0.0,0.0), (0.0,1.0,.0), (0.0,0.0,1.0), (1.0,-1.0,0.5)]
+    ViewsX = [ 460.0, -160.0, -160.0, -25.0]
+    ViewsY = [ -295.0, -295.0, 240.0, 375.0]
+    ViewsScale     = [ 0.2, 0.2, 0.2, 0.1 ]
+    ViewsRotation  = [ 90.0, 90.0, 0.0, 180.0 ]
+    ViewsHiddenL   = [ True, True, True, True ]
+    
+    for i in range(len(Views)):
+        Views[i].Source    = doc.complete_rack
+        Views[i].Direction = ViewsDirection[i]
+        Views[i].X         = ViewsX[i]
+        Views[i].Y         = ViewsY[i]
+        Views[i].Scale     = ViewsScale[i]
+        Views[i].Rotation  = ViewsRotation[i]
+        Views[i].ShowHiddenLines = ViewsHiddenL[i] 
+    
+        doc.Page.addObject(Views[i])
