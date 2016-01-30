@@ -1,16 +1,16 @@
 Python API
 ===
-The Python API is eventually intended to provide the full level of control afforded by the FreeCAD GUI.  This wiki page is a place to put notes currently, but will hopefully evolve towards a proper API description.
+The Python API is eventually intended to provide the full level of control afforded by the FreeCAD GUI.  This wiki page is a place to put notes currently, but will hopefully evolve towards a proper API description.  
 -wf: see issue #1 and FCDraw2Test/Scripts
 
 Python interface to the TechDraw workbench:
 ---
-Should provide at least the level of control as existing Drawing's Python interface.  Would be nice to preserve compatibility with it, but I suspect that the document model is different enough that it won't be possible.
+Should provide at least the level of control as existing Drawing's Python interface.  Would be nice to preserve compatibility with it, but I suspect that the document model is different enough that it won't be possible.  
 -wf: I am doubtful about compatibility with old Drawings.  
 
 Python interface to the existing Drawing workbench:
 ---
-    In App/AppDrawingPy.cpp:
+    In App/AppDrawingPy.cpp:  
 -wf: the various "project" routines should move as is. They deal with 3D to 3D or 3D to string.  They don't touch actual Drawings at all.
 
     project("O!|O!")
@@ -36,17 +36,17 @@ Python interface to the existing Drawing workbench:
     In Gui/AppDrawingGuiPy.cpp:
     
     open("et")
-      No docs
--wf: 
+      No docs  
+-wf: don't think TechDraw does this.  Might use it to open old style Drawings?
     insert("et|s")
-      No docs
+      No docs  
 -wf: believe this is almost equivalent to DrawViewSymbol with some Py code to get the SVG file from the OS.
     
-    export("Oet")
+    export("Oet")  
 -wf: this is probably a good place to implement CmdTechDrawExportPage
       No docs
 
-Views are manipulated through their properties.  As an example (from https://github.com/gvoigt/freecad-storage-rack/blob/master/kitchen.FCMacro ):
+Views are manipulated through their properties.  As an example (from https://github.com/gvoigt/freecad-storage-rack/blob/master/kitchen.FCMacro ):  
 -wf: we can almost do this now.  Rotation is an issue, as TechDraw rotates the View on the Page and Drawing rotates the Part?
 
     doc.addObject('Drawing::FeaturePage','Page')
