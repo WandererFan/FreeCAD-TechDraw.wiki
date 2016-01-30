@@ -13,7 +13,7 @@ Python interface to the existing Drawing workbench:
     In App/AppDrawingPy.cpp:  
 -wf: the various "project" routines should move as is. They deal with 3D to 3D or 3D to string.  They don't touch actual Drawings at all.
 
-    project("O!|O!")
+<    project("O!|O!")
       [visiblyG0,visiblyG1,hiddenG0,hiddenG1] = project(TopoShape[,App.Vector Direction, string type])
       -- Project a shape and return the visible/invisible parts of it.
     
@@ -31,18 +31,18 @@ Python interface to the existing Drawing workbench:
 
     removeSvgTags("s")
       string = removeSvgTags(string) -- Removes the opening and closing svg tags
-      and other metatags from a svg code, making it embeddable
+      and other metatags from a svg code, making it embeddable>
     
     In Gui/AppDrawingGuiPy.cpp:
     
-    open("et")
-      No docs  
+<    open("et")
+      No docs>  
 -wf: don't think TechDraw does this.  Might use it to open old style Drawings?  
-    insert("et|s")
-      No docs  
+<    insert("et|s")
+      No docs>   
 -wf: believe this is almost equivalent to DrawViewSymbol with some Py code to get the SVG file from the OS.  
-    export("Oet")  
-      No docs  
+<    export("Oet")  
+      No docs>  
 -wf: this is probably a good place to implement CmdTechDrawExportPage  
 
 Views are manipulated through their properties.  As an example (from https://github.com/gvoigt/freecad-storage-rack/blob/master/kitchen.FCMacro ):  
