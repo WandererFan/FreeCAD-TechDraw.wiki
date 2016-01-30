@@ -37,14 +37,13 @@ Python interface to the existing Drawing workbench:
     
     open("et")
       No docs  
--wf: don't think TechDraw does this.  Might use it to open old style Drawings?
+-wf: don't think TechDraw does this.  Might use it to open old style Drawings?  
     insert("et|s")
       No docs  
--wf: believe this is almost equivalent to DrawViewSymbol with some Py code to get the SVG file from the OS.
-    
+-wf: believe this is almost equivalent to DrawViewSymbol with some Py code to get the SVG file from the OS.  
     export("Oet")  
--wf: this is probably a good place to implement CmdTechDrawExportPage
-      No docs
+      No docs  
+-wf: this is probably a good place to implement CmdTechDrawExportPage  
 
 Views are manipulated through their properties.  As an example (from https://github.com/gvoigt/freecad-storage-rack/blob/master/kitchen.FCMacro ):  
 -wf: we can almost do this now.  Rotation is an issue, as TechDraw rotates the View on the Page and Drawing rotates the Part?
