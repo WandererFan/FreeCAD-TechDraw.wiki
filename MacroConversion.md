@@ -1,6 +1,6 @@
 ###Notes on Conversion of Spice Rack Macro to TechDraw
 
-Modified macro is FCDraw2Test/Scripts/mod4TD/gvKitchen/rackDraw.FCMacro
+Modified macro in FCDraw2Test/Scripts/mod4TD/gvKitchen/rackDraw.FCMacro is based on [this original work.](https://github.com/gvoigt/freecad-storage-rack/blob/master/kitchen.FCMacro)  
 
 - X,Y position of Views
   - in TechDraw the X,Y is the actual position of the View (center) on Page.
