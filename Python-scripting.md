@@ -3,7 +3,7 @@ Python API
 This wiki page is a place to put notes currently, but will hopefully evolve towards a proper API description.  
 -wf: see issue #1 and FCDraw2Test/Scripts
 
-Currently, the plan is to not preserve API compatibility between the old Drawing and the new TechDraw modules.
+Currently, the plan is to not preserve API compatibility between the old Drawing and the new TechDraw modules.  
 [Notes on converting Drawing macros to TechDraw](MacroConversion)
 
 Python interface to the TechDraw workbench:
