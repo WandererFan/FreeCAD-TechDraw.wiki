@@ -12,14 +12,14 @@ Modified macro in FCDraw2Test/Scripts/mod4TD/gvKitchen/rackDraw.FCMacro is based
   - in TechDraw, this controls the projection plane(?)
   - in Drawing, this does not exist(?). Projection plane is automagic?
 - Page.addView
-  - in TechDraw, doc.addObject(view) + doc.page.addObject(view)
-  - in Drawing, doc.addObject(view) + doc.page.addView(view)
+  - in TechDraw, doc.addObject(view) + doc.page.addView(view)
+  - in Drawing, doc.addObject(view) + doc.page.addObject(view)
 - Project Normal Direction
   - does not seem to work the same. identical values give different projections
 - Hidden Lines
   - in TechDraw, hidden lines are difficult to see (change colour? weight?)
 - Document Block
-  - in TechDraw, the bottom right documentation block is much smaller than in Drawing
+  - in TechDraw, the bottom right documentation block is much smaller than in Drawing. Not strictly a macro issue.
 - Template File Name
   - in TechDraw, Template file name is a property of Template object
   - in Drawing, Template file name is a property of Page
