@@ -2,7 +2,6 @@
 
 Current Activity
 * [[Python scripting]]
-* Draft object
 
 Next Steps
 * Preferences clean up
