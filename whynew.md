@@ -10,3 +10,5 @@ Some other drivers for TechDraw:
 * I also like Luke's method of allowing changing the text via clicking on the relevant text in the Drawing - much more polished than using the Property Editor.(ian.rees)
 * hatching requires an external SVG viewer
 * QtSvg is deprecated (blog.qt.digia.com/blog/2011/05/12/qt-modules-maturity-level-the-list)
+
+During development, it became increasingly difficult to merge new TechDraw functions into the continually changing Drawing module. This led to the decision to separate the two modules.  Both modules can coexist in a single version of FreeCAD. 
