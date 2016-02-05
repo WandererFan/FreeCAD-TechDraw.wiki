@@ -1,10 +1,13 @@
 Python API
 ===
 This wiki page is a place to put notes currently, but will hopefully evolve towards a proper API description.  
--wf: see issue #1 and FCDraw2Test/Scripts
+
+Sample Macros
+Examples of macros using basic TechDraw functionality are located here: [Samples](https://github.com/WandererFan/FCDraw2Test/tree/master/Scripts)  
 
 Currently, the plan is to not preserve API compatibility between the old Drawing and the new TechDraw modules. DrawViewSymbol may provide a basis for displaying Drawing module SVG.   
-[Notes on converting Drawing macros to TechDraw](MacroConversion)
+[Notes on converting Drawing macros to TechDraw](MacroConversion)  
+[Compatibilty](Compatibility)  
 
 Python interface to the TechDraw workbench:
 ---
