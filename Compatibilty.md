@@ -1,0 +1,8 @@
+
+The TechDraw Python API is not consistent with the Drawing API.  For details, see: 
+[Python API](Python)  
+[Macro Conversion](macros)
+
+Draft module addDraftView function does not work with TechDraw.  The TechDraw::DrawViewDraft object provides some of this functionality. New Draft/Arch functions to provide full functionality are planned. 
+
+A partial solution to converting Drawing module pages to TechDraw pages is provided by [moveViews.py](https://github.com/WandererFan/FreeCAD-TechDraw/tree/TechDraw/).
