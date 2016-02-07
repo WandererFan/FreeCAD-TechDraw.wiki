@@ -7,7 +7,7 @@ Next Steps
 * Preferences clean up
 * Faces/Hatch Areas
 * Hatch Area rendering (fuzzy patterns)
-* User testing
+* User feedback
 
 Later
 * [Issue resolution](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
