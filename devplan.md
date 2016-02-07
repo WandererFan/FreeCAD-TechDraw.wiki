@@ -10,5 +10,5 @@ Next Steps
 * User testing
 
 Later
-* Issue resolution
+* [Issue resolution](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
 
