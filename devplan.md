@@ -2,6 +2,8 @@
 
 Current Activity
 * [[Python scripting]]
+* issue #7 Projection Results
+* 
 
 Next Steps
 * Preferences clean up
