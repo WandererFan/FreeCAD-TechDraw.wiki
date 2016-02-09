@@ -2,7 +2,7 @@
 
 Current Activity
 * [[Python scripting]]
-* issue #7 Projection Results
+* [issue #7](https://github.com/WandererFan/FreeCAD-TechDraw/issues/7) Projection Results
 * 
 
 Next Steps
