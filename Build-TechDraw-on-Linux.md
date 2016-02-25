@@ -1,1 +1,0 @@
-To build a version of FreeCAD that includes the TechDraw module: 
