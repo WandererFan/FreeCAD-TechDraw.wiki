@@ -2,7 +2,8 @@
 
 Current Activity
 * [[Python scripting]]
-* issue #42 Links to 3D Geometry
+* issue #42 Links to 3D Geometry   
+* [Bug fixes](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
 
 Next Steps
 * Faces/Hatch Areas
@@ -10,5 +11,5 @@ Next Steps
 * User feedback
 
 Later
-* [Issue resolution](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
+*  [Enhancements](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
 
