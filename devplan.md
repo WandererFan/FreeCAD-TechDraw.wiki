@@ -3,7 +3,8 @@
 Current Activity
 * [[Python scripting]]
 * [issue #46 True Dimensions Do Not...](https://github.com/WandererFan/FreeCAD-TechDraw/issues/46)
-* [issue #23 Drawing Without Gui](https://github.com/WandererFan/FreeCAD-TechDraw/issues/23)          
+* [issue #23 Drawing Without Gui](https://github.com/WandererFan/FreeCAD-TechDraw/issues/23) 
+* Life with 0.17         
 * [Bug fixes](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
 
 Next Steps
