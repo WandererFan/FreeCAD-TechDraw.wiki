@@ -3,14 +3,15 @@
 Current Activity
 * [[Python scripting]] (ongoing)
 * [issue #23 Drawing Without Gui](https://github.com/WandererFan/FreeCAD-TechDraw/issues/23) 
-* [Bug fixes](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
-* Multi-platform support (Win/OSX/Linux)
+* [issue #18 Template Issues](https://github.com/WandererFan/FreeCAD-TechDraw/issues/18)  
+* [Bug fixes](https://github.com/WandererFan/FreeCAD-TechDraw/issues) 
+* [Basic usage wiki](http://www.freecadweb.org/wiki/index.php?title=TechDraw_Module)   
 
 Next Steps
 * [Faces/Hatch Areas](https://github.com/WandererFan/FreeCAD-TechDraw/issues/42)    
 * [Hatch Area rendering (fuzzy patterns)](https://github.com/WandererFan/FreeCAD-TechDraw/issues/8)    
 * User feedback
-* Basic usage wiki
+* 
 
 Later
 *  [Enhancements](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
