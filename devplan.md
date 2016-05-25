@@ -3,6 +3,7 @@
 Current Activity
 * [[Python scripting]] (ongoing)
 * [issue #23 Drawing Without Gui](https://github.com/WandererFan/FreeCAD-TechDraw/issues/23) 
+* [issue #2 Faces/Hatch Areas](https://github.com/WandererFan/FreeCAD-TechDraw/issues/2)   
 * [Bug fixes](https://github.com/WandererFan/FreeCAD-TechDraw/issues) 
 * [Basic usage wiki](http://www.freecadweb.org/wiki/index.php?title=TechDraw_Module)   
 
