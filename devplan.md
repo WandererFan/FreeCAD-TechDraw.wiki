@@ -2,7 +2,7 @@
 
 Current Activity
 * Code quality review  
-* DraftView issue
+* Issue #5 DraftView 
 
 Next Steps
 * User feedback
