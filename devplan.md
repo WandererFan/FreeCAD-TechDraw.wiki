@@ -2,7 +2,7 @@
 
 Current Activity
 * Code quality review  
-* Issue #5 DraftView 
+* [Issue #5](https://github.com/WandererFan/FreeCAD-TechDraw/issues/5) DraftView 
 
 Next Steps
 * User feedback
