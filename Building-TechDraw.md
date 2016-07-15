@@ -1,3 +1,5 @@
+### TechDraw has been merged into the FreeCAD master branch. Refer to build instructions for v0.17 master ###
+
 Note: TechDraw is now using the 0.17 code base.  0.17 has minimum version requirements for g++, cmake and boost. See the [install/compile](http://www.forum.freecadweb.org/viewforum.php?f=4) forum for details.
 
 FreeCAD is a fairly large and complicated application, requiring several dependencies and steps to build.  If you would like to try out the TechDraw module within FreeCAD, please be sure that you can build the main [FreeCAD master repository](https://github.com/FreeCAD/FreeCAD) before moving on to the TechDraw enabled FreeCAD found here.  To build FreeCAD, follow the instructions for your platform ([Windows](http://freecadweb.org/wiki/index.php?title=CompileOnWindows) [Linux](http://www.freecadweb.org/wiki/index.php?title=CompileOnUnix) [Mac](http://www.freecadweb.org/wiki/index.php?title=CompileOnMac)) from the [FreeCAD wiki](http://www.freecadweb.org/wiki/index.php).
