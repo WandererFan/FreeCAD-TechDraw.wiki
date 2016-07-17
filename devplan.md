@@ -7,7 +7,8 @@ Current Activity
 * User feedback
 
 Next Steps
-* Improve wiki  
+* Improve wiki 
+* Investigate salvaging DrawingDimensioningWB functions 
 
 Later
 *  [Enhancements](https://github.com/WandererFan/FreeCAD-TechDraw/issues)
